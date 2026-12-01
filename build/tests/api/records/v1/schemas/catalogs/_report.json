@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.api.records.v1.schemas.catalogs - Schema for catalogs",
   "bblockName": "Schema for catalogs",
   "bblockId": "ogc.api.records.v1.schemas.catalogs",
-  "generated": "2026-11-30T11:32:17.724565+00:00",
+  "generated": "2026-12-01T03:07:00.384206+00:00",
   "result": true,
   "items": [],
   "globalErrors": {},
