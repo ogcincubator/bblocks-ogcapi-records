@@ -1,5 +1,4 @@
 Validation report for ogc.api.records.v1.schemas.linkTemplate - Schema for linkTemplate
-Generated 2026-12-01T03:06:59.685827+00:00
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting
@@ -14,7 +13,7 @@ Validation passed
 === SHACL ===
 Validation result for _sources/v1/schemas/linkTemplate/rules.shacl: no results
 Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:
- - Shape rec:testAllVarsInTemplate: _:Nd7cf9d79808f4d14acaa93db5253f6c7
+ - Shape rec:testAllVarsInTemplate: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
 
 === End SHACL ===
 

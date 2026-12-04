@@ -1,5 +1,4 @@
 Validation report for ogc.api.records.v1.schemas.linkTemplate - Schema for linkTemplate
-Generated 2026-12-01T03:06:59.651871+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -21,12 +20,12 @@ Validation result for _sources/v1/schemas/linkTemplate/rules.shacl: 1 violation
 ** Validation error **
 Violation (sh:SPARQLConstraintComponent):
   Source shape: rec:testAllVarsInTemplate
-  Focus node: _:N6348e3a485774dddac9dc67dd01690ae
+  Focus node: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
   Result path: rec:hasVariable
-  Value: _:N6348e3a485774dddac9dc67dd01690ae
+  Value: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
   Message: variables must exist in uri template
 Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:
- - Shape rec:testAllVarsInTemplate: _:N6348e3a485774dddac9dc67dd01690ae
+ - Shape rec:testAllVarsInTemplate: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
 
 === End SHACL ===
 

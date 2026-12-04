@@ -2,7 +2,6 @@
   "title": "Validation report for ogc.api.records.v1.schemas.landingPage - Schema for landingPage",
   "bblockName": "Schema for landingPage",
   "bblockId": "ogc.api.records.v1.schemas.landingPage",
-  "generated": "2026-12-01T03:06:59.695045+00:00",
   "result": true,
   "items": [],
   "globalErrors": {},

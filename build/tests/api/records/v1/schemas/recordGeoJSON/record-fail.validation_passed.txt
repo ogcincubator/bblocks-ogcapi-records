@@ -1,5 +1,4 @@
 Validation report for ogc.api.records.v1.schemas.recordGeoJSON - Schema for recordGeoJSON
-Generated 2026-12-01T03:07:00.261873+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===

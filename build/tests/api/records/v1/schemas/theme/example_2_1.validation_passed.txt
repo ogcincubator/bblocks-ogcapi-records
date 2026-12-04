@@ -1,5 +1,4 @@
 Validation report for ogc.api.records.v1.schemas.theme - Schema for theme
-Generated 2026-12-01T03:06:59.529454+00:00
 === Files ===
 Using examples/schemes.json from examples
 JSON-LD context is present - uplifting

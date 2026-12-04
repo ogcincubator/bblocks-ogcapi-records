@@ -1,5 +1,4 @@
 Validation report for ogc.api.records.records-ontology - OGC API Records Ontology
-Generated 2026-12-01T03:06:59.503083+00:00
 === Files ===
 Using example.ttl from examples
 Output Turtle example_1_1.ttl kept as provided
