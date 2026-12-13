@@ -161,14 +161,14 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-10T03:06:04.544518"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-10T03:06:04.404925"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-13T03:05:58.901152"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-13T03:05:58.738248"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
                 [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:cd09dfe4ef3583a18e9f1cba40ca3a38b5700318" ;
+                    dct:hasVersion "git:c8f6c77b4c001456402c5e89407acb93b847b958" ;
                     rdfs:seeAlso <https://ogcincubator.github.io/bblocks-ogcapi-records/build/register.json> ] ;
             prov:wasAssociatedWith _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ] .
 
@@ -672,7 +672,7 @@
 
 These elements are re-used by the [STAC](](https://ogcincubator.github.io/bblocks-stac/) and [GeoDCAT implementation](../geodcat-ogc-api-records), binding Records schemas to DCAT and GeoDCAT ontologies.
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-10T03:05:57.532636"^^xsd:dateTime ;
+    dct:modified "2026-12-13T03:05:50.901885"^^xsd:dateTime ;
     void:sparqlEndpoint <https://defs-dev.opengis.net/fuseki/sparql> ;
     owl:imports <https://ogcincubator.github.io/bblocks-ogcapi-features/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
