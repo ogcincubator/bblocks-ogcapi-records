@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T03:05:58.720571+00:00",
+  "generated": "2026-12-16T03:04:31.399321+00:00",
   "summary": {
     "total": 15,
     "passed": 15,
@@ -356,36 +356,36 @@
                 {
                   "op": "shacl-report",
                   "shaclFile": "_sources/v1/schemas/linkTemplate/rules.shacl",
-                  "graph": "@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix ns1: <http://www.iana.org/assignments/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix rec: <https://www.opengis.net/def/ogc-api/records/> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06 ;\n            sh:resultMessage \"variables must exist in uri template\" ;\n            sh:resultPath rec:hasVariable ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraint [ sh:select \"\"\"\n      PREFIX rec:    <https://www.opengis.net/def/ogc-api/records/>\n      prefix oa: <http://www.w3.org/ns/oa#>\n      PREFIX dct: <http://purl.org/dc/terms/>\n      SELECT $this ?path ?value ?template\n      WHERE {\n        BIND (rec:hasVariable as ?path)\n        $this rec:hasVariable/dct:identifier ?var .\n        $this rec:uriTemplate ?template .\n      }\n      GROUP BY $this ?path ?value ?template\n      HAVING ( COUNT(?var) != SUM(\n         IF(\n            CONTAINS(?template, CONCAT(\"{\",?var,\"}\"  )),1,0 )\n  ) )\n\n    \"\"\" ] ;\n            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;\n            sh:sourceShape rec:testAllVarsInTemplate ;\n            sh:value _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06 ] .\n\n_:cb3f95e6d33f8b3c28230e5eb1e588152ca89e7fe50017e5a8a3c812024ac5b177 dcterms:format \"array\" ;\n    dcterms:identifier \"not-bbox\" .\n\n_:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06 rdfs:label \"World Ozone and Ultraviolet Radiation Data Centre (WOUDC) stations\" ;\n    ns1:relation <http://www.iana.org/assignments/relation/describes> ;\n    rec:hasVariable _:cb3f95e6d33f8b3c28230e5eb1e588152ca89e7fe50017e5a8a3c812024ac5b177 ;\n    rec:uriTemplate \"https://geo.woudc.org/ows?crs={crs}&bbox={bbox}\"^^xsd:string .\n\n",
+                  "graph": "@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix ns1: <http://www.iana.org/assignments/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix rec: <https://www.opengis.net/def/ogc-api/records/> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode _:cbc2bb875abd1339d5x0 ;\n            sh:resultMessage \"variables must exist in uri template\" ;\n            sh:resultPath rec:hasVariable ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraint [ sh:select \"\"\"\n      PREFIX rec:    <https://www.opengis.net/def/ogc-api/records/>\n      prefix oa: <http://www.w3.org/ns/oa#>\n      PREFIX dct: <http://purl.org/dc/terms/>\n      SELECT $this ?path ?value ?template\n      WHERE {\n        BIND (rec:hasVariable as ?path)\n        $this rec:hasVariable/dct:identifier ?var .\n        $this rec:uriTemplate ?template .\n      }\n      GROUP BY $this ?path ?value ?template\n      HAVING ( COUNT(?var) != SUM(\n         IF(\n            CONTAINS(?template, CONCAT(\"{\",?var,\"}\"  )),1,0 )\n  ) )\n\n    \"\"\" ] ;\n            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;\n            sh:sourceShape rec:testAllVarsInTemplate ;\n            sh:value _:cbc2bb875abd1339d5x0 ] .\n\n_:cbc2bb875abd1339d5x3 dcterms:format \"array\" ;\n    dcterms:identifier \"not-bbox\" .\n\n_:cbc2bb875abd1339d5x0 rdfs:label \"World Ozone and Ultraviolet Radiation Data Centre (WOUDC) stations\" ;\n    ns1:relation <http://www.iana.org/assignments/relation/describes> ;\n    rec:hasVariable _:cbc2bb875abd1339d5x3 ;\n    rec:uriTemplate \"https://geo.woudc.org/ows?crs={crs}&bbox={bbox}\"^^xsd:string .\n\n",
                   "isError": false,
                   "message": "Validation result for _sources/v1/schemas/linkTemplate/rules.shacl: 1 violation"
                 },
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06",
+                  "focusNode": "cb81b5c2e18c7c1cc3x1",
                   "resultPath": "rec:hasVariable",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
                   "sourceShape": "https://www.opengis.net/def/ogc-api/records/testAllVarsInTemplate",
                   "sourceShapeDescription": "rec:testAllVarsInTemplate",
-                  "value": "_:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06",
+                  "value": "_:cb81b5c2e18c7c1cc3x1",
                   "resultMessage": "variables must exist in uri template",
                   "shaclFile": "_sources/v1/schemas/linkTemplate/rules.shacl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:SPARQLConstraintComponent):\n  Source shape: rec:testAllVarsInTemplate\n  Focus node: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06\n  Result path: rec:hasVariable\n  Value: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06\n  Message: variables must exist in uri template"
+                  "message": "Violation (sh:SPARQLConstraintComponent):\n  Source shape: rec:testAllVarsInTemplate\n  Focus node: _:cb81b5c2e18c7c1cc3x1\n  Result path: rec:hasVariable\n  Value: _:cb81b5c2e18c7c1cc3x1\n  Message: variables must exist in uri template"
                 },
                 {
                   "shaclFile": "_sources/v1/schemas/linkTemplate/rules.shacl",
                   "focusNodes": {
                     "rec:testAllVarsInTemplate": {
                       "nodes": [
-                        "_:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06"
+                        "_:cb81b5c2e18c7c1cc3x1"
                       ]
                     }
                   },
                   "isError": false,
-                  "message": "Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:\n - Shape rec:testAllVarsInTemplate: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06\n"
+                  "message": "Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:\n - Shape rec:testAllVarsInTemplate: _:cb81b5c2e18c7c1cc3x1\n"
                 }
               ]
             }
@@ -461,12 +461,12 @@
                   "focusNodes": {
                     "rec:testAllVarsInTemplate": {
                       "nodes": [
-                        "_:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06"
+                        "_:cb96f8cbb5a3a84e36x4"
                       ]
                     }
                   },
                   "isError": false,
-                  "message": "Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:\n - Shape rec:testAllVarsInTemplate: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06\n"
+                  "message": "Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:\n - Shape rec:testAllVarsInTemplate: _:cb96f8cbb5a3a84e36x4\n"
                 }
               ]
             }

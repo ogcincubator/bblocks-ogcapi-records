@@ -20,12 +20,12 @@ Validation result for _sources/v1/schemas/linkTemplate/rules.shacl: 1 violation
 ** Validation error **
 Violation (sh:SPARQLConstraintComponent):
   Source shape: rec:testAllVarsInTemplate
-  Focus node: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
+  Focus node: _:cb81b5c2e18c7c1cc3x1
   Result path: rec:hasVariable
-  Value: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
+  Value: _:cb81b5c2e18c7c1cc3x1
   Message: variables must exist in uri template
 Focus nodes for _sources/v1/schemas/linkTemplate/rules.shacl:
- - Shape rec:testAllVarsInTemplate: _:cb7fcdfe5aee807d55ac11441b73baa910f68e20394a86fbb2ac60d3720a5f8a06
+ - Shape rec:testAllVarsInTemplate: _:cb81b5c2e18c7c1cc3x1
 
 === End SHACL ===
 
