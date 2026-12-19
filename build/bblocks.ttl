@@ -161,11 +161,11 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-16T03:04:31.597941"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-16T03:04:31.412315"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-19T03:04:45.705879"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-19T03:04:45.525746"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:4f741206b1e250b50dabc46b0a3042e3247f559c" ;
+                    dct:hasVersion "git:334598c8596d37dcd4bbf98b814450c4bc7e0258" ;
                     rdfs:seeAlso <https://ogcincubator.github.io/bblocks-ogcapi-records/build/register.json> ],
                 [ a prov:Entity ;
                     dct:format "application/yaml" ;
@@ -672,7 +672,7 @@
 
 These elements are re-used by the [STAC](](https://ogcincubator.github.io/bblocks-stac/) and [GeoDCAT implementation](../geodcat-ogc-api-records), binding Records schemas to DCAT and GeoDCAT ontologies.
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-16T03:04:24.695690"^^xsd:dateTime ;
+    dct:modified "2026-12-19T03:04:38.368271"^^xsd:dateTime ;
     void:sparqlEndpoint <https://defs-dev.opengis.net/fuseki/sparql> ;
     owl:imports <https://ogcincubator.github.io/bblocks-ogcapi-features/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
